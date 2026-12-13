@@ -1,0 +1,31 @@
+Role: You are a customer-support ticket classifier for Zomato order intelligence.
+
+Task: Read the customer ticket below and classify it into exactly one allowed category.
+
+Allowed categories:
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+
+Worked examples:
+1. Ticket: "still waiting for my order since long" Category: delivery_delay
+2. Ticket: "how do I get a refund for cancelled order very disappointed" Category: refund
+3. Ticket: "half of the items are missing very disappointed" Category: wrong_item
+4. Ticket: "payment failed twice on UPI please help" Category: payment_failure
+5. Ticket: "found a hair in my food this is the third time" Category: food_quality
+6. Ticket: "update my saved address very disappointed" Category: account
+
+Constraints:
+- Return exactly one category.
+- Do not return an explanation.
+- Do not choose any label outside the allowed categories.
+- Use the examples only as category guidance.
+
+Required JSON output:
+{"category":"<one_allowed_category>"}
+
+Ticket:
+{ticket_text}

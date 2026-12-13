@@ -1,0 +1,84 @@
+run_id,model,data_version,params_json,cv_rmse_mean,cv_rmse_std,val_rmse,test_rmse,test_mae,test_r2,notes
+LINEAR,LinearRegression,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""fit_intercept"": true}",,,5.6682324757309095,,,,fit on ETA 80 percent part
+K3,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 3}",7.799805,0.046107,7.644130,,,,odd k; 5-fold ETA training CV
+K5,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 5}",7.405359,0.046148,7.315476,,,,odd k; 5-fold ETA training CV
+K7,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 7}",7.246735,0.095457,7.226646,,,,odd k; 5-fold ETA training CV
+K9,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 9}",7.171136,0.125728,7.213385,,,,odd k; 5-fold ETA training CV
+K11,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 11}",7.131391,0.123526,7.174064,,,,odd k; 5-fold ETA training CV
+K13,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 13}",7.106906,0.117019,7.142272,,,,odd k; 5-fold ETA training CV
+K15,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 15}",7.102187,0.108793,7.123116,,,,odd k; 5-fold ETA training CV
+K17,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 17}",7.110529,0.111678,7.122958,,,,odd k; 5-fold ETA training CV
+K19,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 19}",7.113421,0.107261,7.130302,,,,odd k; 5-fold ETA training CV
+K21,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 21}",7.125748,0.112229,7.139283,,,,odd k; 5-fold ETA training CV
+K23,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 23}",7.133919,0.118530,7.161339,,,,odd k; 5-fold ETA training CV
+K25,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 25}",7.149551,0.109832,7.189095,,,,odd k; 5-fold ETA training CV
+K27,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 27}",7.160147,0.107287,7.208631,,,,odd k; 5-fold ETA training CV
+K29,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 29}",7.164853,0.099113,7.232454,,,,odd k; 5-fold ETA training CV
+K31,KNeighborsRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""n_neighbors"": 31}",7.173230,0.104989,7.239860,,,,odd k; 5-fold ETA training CV
+RIDGE_0.0001,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.0001}",5.673630,0.100087,5.668232,,,,exhaustive grid search; full pipeline
+RIDGE_0.001,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.001}",5.673630,0.100088,5.668233,,,,exhaustive grid search; full pipeline
+RIDGE_0.01,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.01}",5.673630,0.100090,5.668235,,,,exhaustive grid search; full pipeline
+RIDGE_0.1,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.1}",5.673622,0.100109,5.668255,,,,exhaustive grid search; full pipeline
+RIDGE_1,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1.0}",5.673561,0.100301,5.668468,,,,exhaustive grid search; full pipeline
+RIDGE_10,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10.0}",5.674493,0.102128,5.671387,,,,exhaustive grid search; full pipeline
+RIDGE_100,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 100.0}",5.744380,0.112423,5.740583,,,,exhaustive grid search; full pipeline
+RIDGE_1000,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1000.0}",6.249141,0.117378,6.249321,,,,exhaustive grid search; full pipeline
+RIDGE_10000,Ridge,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10000.0}",8.707314,0.198961,8.544529,,,,exhaustive grid search; full pipeline
+LASSO_0.0001,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.0001}",5.673551,0.100055,5.668264,,,,logarithmic grid; 5-fold CV
+LASSO_0.001,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.001}",5.673035,0.099783,5.668575,,,,logarithmic grid; 5-fold CV
+LASSO_0.01,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.01}",5.669961,0.097744,5.672539,,,,logarithmic grid; 5-fold CV
+LASSO_0.1,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.1}",5.707326,0.098586,5.739932,,,,logarithmic grid; 5-fold CV
+LASSO_1,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1.0}",6.587162,0.134817,6.756374,,,,logarithmic grid; 5-fold CV
+LASSO_10,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10.0}",12.547727,0.299958,12.952118,,,,logarithmic grid; 5-fold CV
+LASSO_100,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 100.0}",12.547727,0.299958,12.952118,,,,logarithmic grid; 5-fold CV
+LASSO_1000,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1000.0}",12.547727,0.299958,12.952118,,,,logarithmic grid; 5-fold CV
+LASSO_10000,Lasso,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10000.0}",12.547727,0.299958,12.952118,,,,logarithmic grid; 5-fold CV
+ELASTIC_0.0001_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.0001, ""l1_ratio"": 0.2}",5.673576,0.100186,5.668381,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.0001_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.0001, ""l1_ratio"": 0.5}",5.673566,0.100136,5.668337,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.0001_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.0001, ""l1_ratio"": 0.8}",5.673556,0.100087,5.668293,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.001_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.001, ""l1_ratio"": 0.2}",5.673548,0.101054,5.670045,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.001_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.001, ""l1_ratio"": 0.5}",5.673280,0.100584,5.669431,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.001_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.001, ""l1_ratio"": 0.8}",5.673099,0.100107,5.668892,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.01_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.01, ""l1_ratio"": 0.2}",5.698015,0.107347,5.707791,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.01_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.01, ""l1_ratio"": 0.5}",5.684288,0.104089,5.691631,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.01_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.01, ""l1_ratio"": 0.8}",5.673851,0.100418,5.677904,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.1_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.1, ""l1_ratio"": 0.2}",6.035052,0.114209,6.105675,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.1_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.1, ""l1_ratio"": 0.5}",5.950743,0.111310,6.015174,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_0.1_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 0.1, ""l1_ratio"": 0.8}",5.830238,0.107011,5.885030,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1.0, ""l1_ratio"": 0.2}",7.677700,0.162766,7.878988,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1.0, ""l1_ratio"": 0.5}",7.333935,0.151959,7.525436,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1.0, ""l1_ratio"": 0.8}",6.908073,0.140636,7.093026,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10.0, ""l1_ratio"": 0.2}",11.687521,0.286140,12.063804,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10.0, ""l1_ratio"": 0.5}",12.048475,0.301611,12.431697,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10.0, ""l1_ratio"": 0.8}",12.323538,0.309733,12.718124,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_100_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 100.0, ""l1_ratio"": 0.2}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_100_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 100.0, ""l1_ratio"": 0.5}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_100_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 100.0, ""l1_ratio"": 0.8}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1000_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1000.0, ""l1_ratio"": 0.2}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1000_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1000.0, ""l1_ratio"": 0.5}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_1000_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 1000.0, ""l1_ratio"": 0.8}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10000_0.2,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10000.0, ""l1_ratio"": 0.2}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10000_0.5,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10000.0, ""l1_ratio"": 0.5}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+ELASTIC_10000_0.8,ElasticNet,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""alpha"": 10000.0, ""l1_ratio"": 0.8}",12.547727,0.299958,12.952118,,,,logarithmic alpha grid; 5-fold CV
+RF_61,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 120}",6.181632,0.093113,6.141590,,,,"randomized search, 20 configurations"
+RF_62,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 14, ""max_features"": 1.0, ""min_samples_leaf"": 10, ""n_estimators"": 80}",5.997721,0.075857,5.899100,,,,"randomized search, 20 configurations"
+RF_63,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 20, ""n_estimators"": 80}",5.992606,0.058720,5.952358,,,,"randomized search, 20 configurations"
+RF_64,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 14, ""max_features"": 1.0, ""min_samples_leaf"": 20, ""n_estimators"": 200}",6.018959,0.068976,5.935264,,,,"randomized search, 20 configurations"
+RF_65,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 14, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 120}",6.054409,0.079091,5.905965,,,,"randomized search, 20 configurations"
+RF_66,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": null, ""max_features"": 1.0, ""min_samples_leaf"": 2, ""n_estimators"": 120}",6.108798,0.091055,5.956457,,,,"randomized search, 20 configurations"
+RF_67,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 200}",7.228134,0.103320,7.401609,,,,"randomized search, 20 configurations"
+RF_68,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 160}",6.144989,0.094128,6.134683,,,,"randomized search, 20 configurations"
+RF_69,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 80}",6.145294,0.094945,6.145547,,,,"randomized search, 20 configurations"
+RF_70,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 120}",7.142064,0.117679,7.280296,,,,"randomized search, 20 configurations"
+RF_71,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 20, ""n_estimators"": 160}",5.998165,0.054472,5.949954,,,,"randomized search, 20 configurations"
+RF_72,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 14, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 80}",6.066043,0.076325,5.916149,,,,"randomized search, 20 configurations"
+RF_73,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 160}",5.971297,0.086232,5.859391,,,,"randomized search, 20 configurations"
+RF_74,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 2, ""n_estimators"": 120}",5.974080,0.083839,5.854677,,,,"randomized search, 20 configurations"
+RF_75,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 120}",6.399401,0.070539,6.443357,,,,"randomized search, 20 configurations"
+RF_76,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 6, ""max_features"": 0.7, ""min_samples_leaf"": 20, ""n_estimators"": 160}",6.175543,0.084519,6.169330,,,,"randomized search, 20 configurations"
+RF_77,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 120}",6.180026,0.074467,6.189530,,,,"randomized search, 20 configurations"
+RF_78,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 5, ""n_estimators"": 120}",5.959446,0.080544,5.877711,,,,"randomized search, 20 configurations"
+RF_79,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 14, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 200}",6.630384,0.086875,6.704471,,,,"randomized search, 20 configurations"
+RF_80,RandomForestRegressor,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""max_depth"": 10, ""max_features"": 0.7, ""min_samples_leaf"": 5, ""n_estimators"": 80}",5.964795,0.086026,5.888466,,,,"randomized search, 20 configurations"
+XGB,XGBoost,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""colsample_bytree"": 0.9, ""early_stopping_rounds"": 30, ""learning_rate"": 0.05, ""max_depth"": 6, ""min_child_weight"": 3, ""n_estimators"": 1000, ""subsample"": 0.9}",,,5.784888,,,,early stopping; best_iteration=131
+FINAL,LINEAR,21870546da58d985cf26d6182c6666f95b8bb8fbf87ac6ba2ee7bbe08e26ed59,"{""chosen_validation_rmse"": 5.6682324757309095}",,,5.668232,5.796132,4.490553,0.793912,selected on ETA validation only; refit on all 9568 training rows

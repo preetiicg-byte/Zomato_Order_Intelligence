@@ -1,0 +1,58 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and bytecode
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and secret files
+.env
+.env.*
+*.key
+*.pem
+
+# Local reference materials
+project reference/
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+
+# Generated vector database
+chroma_store/
+
+# Model binaries and large generated artifacts
+models/*.joblib
+models/*.pt
+models/*.pkl
+models/*.onnx
+models/*.safetensors
+*.h5
+*.ckpt
+
+# Required small model artifacts remain versionable
+!models/eta_pipeline.joblib
+!models/cancel_pipeline.joblib
+!models/cancel_mlp.pt
+
+# Build, distribution, and notebook artifacts
+build/
+dist/
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
+*.ipynb
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

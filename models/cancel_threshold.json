@@ -1,0 +1,7 @@
+{
+  "threshold": 0.14,
+  "selected_by": "training out-of-fold predicted probabilities",
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15,
+  "oof_cost_per_1000": 5610.890468227424
+}

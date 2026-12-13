@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver to London?",
+    "type": "near-domain"
+  },
+  {
+    "question": "Can I place an order for delivery at an airport?",
+    "type": "near-domain"
+  },
+  {
+    "question": "Do you offer scheduled catering orders for a wedding?",
+    "type": "near-domain"
+  },
+  {
+    "question": "Can the platform reserve a restaurant table for me?",
+    "type": "near-domain"
+  },
+  {
+    "question": "What is the capital of France?",
+    "type": "far-domain"
+  },
+  {
+    "question": "Explain the theory of general relativity.",
+    "type": "far-domain"
+  },
+  {
+    "question": "Who won the 2022 football World Cup?",
+    "type": "far-domain"
+  },
+  {
+    "question": "Write a Python sorting algorithm.",
+    "type": "far-domain"
+  }
+]

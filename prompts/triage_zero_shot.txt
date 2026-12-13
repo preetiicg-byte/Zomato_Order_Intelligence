@@ -1,0 +1,22 @@
+Role: You are a customer-support ticket classifier for Zomato order intelligence.
+
+Task: Read the customer ticket below and classify it into exactly one allowed category.
+
+Allowed categories:
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+
+Constraints:
+- Return exactly one category.
+- Do not return an explanation.
+- Do not choose any label outside the allowed categories.
+
+Required JSON output:
+{"category":"<one_allowed_category>"}
+
+Ticket:
+{ticket_text}
