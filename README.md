@@ -312,3 +312,16 @@ Actual verification evidence is in [verification_log.md](docs/verification_log.m
 
 Submit exactly one public GitHub repository link pointing to the `main` branch.
 No external hosted app or shared drive link belongs inside the repository.
+
+## Git and Submission Status
+
+- Current branch: `main`
+- Existing commits: 1
+- Existing remotes: none
+- Commit message: `Complete Zomato Order Intelligence platform`
+- Commit date: 2026-12-13
+- Calendar-date spread: 1 date
+- 12-commit requirement: NOT SATISFIED
+- 8-calendar-day requirement: NOT SATISFIED
+
+No artificial commit dates or fabricated history were created.

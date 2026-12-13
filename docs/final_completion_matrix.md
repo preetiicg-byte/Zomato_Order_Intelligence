@@ -16,7 +16,7 @@
 | ETA and cancellation model cards | docs/model_card_eta.md, docs/model_card_cancel_risk.md | PASS | None |
 | Three cancellation oversight bands | docs/partE responsible report; Part B report | PARTIAL | Three probability boundaries, orders/1000 and band cost are unavailable |
 | Decision records and risk register | docs/decisions.md | PASS | None |
-| Git commit requirement | Git repository status/history | NOT VERIFIED | Repository has no commits; 12 commits across 8 days are not demonstrated |
+| Git commit requirement | Git repository status/history | PARTIAL | One meaningful initial commit exists on main; 12 commits across 8 days are not demonstrated |
 | README reproducible commands | README.md | PASS | Docker commands are documented but unverified |
 
 ## Git result
